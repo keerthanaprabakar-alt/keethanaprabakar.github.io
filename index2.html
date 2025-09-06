@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CampusConnect Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      width: 500px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    input[type="date"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .gender {
+      display: flex;
+      gap: 10px;
+      margin-top: 5px;
+    }
+
+    .gender label {
+      font-weight: normal;
+    }
+
+    .upload-box {
+      padding: 20px;
+      border: 2px dashed #aaa;
+      text-align: center;
+      margin-top: 10px;
+      border-radius: 5px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .reset-btn {
+      background-color: #ddd;
+    }
+
+    .submit-btn {
+      background-color: #28a745;
+      color: white;
+    }
+
+    small {
+      font-size: 12px;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>CampusConnect Form</h2>
+    <p>Student Admission Details</p>
+
+    <form>
+      <label>First Name</label>
+      <input type="text" placeholder="John" required>
+
+      <label>Last Name</label>
+      <input type="text" placeholder="Doe" required>
+
+      <label>Gender</label>
+      <div class="gender">
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+        <label><input type="radio" name="gender" value="other"> Other</label>
+      </div>
+
+      <label>Date of Birth</label>
+      <input type="date">
+
+      <label>Age</label>
+      <input type="number" placeholder="Your age">
+
+      <label>Phone Number</label>
+      <input type="text" placeholder="+1 123 456 7890">
+
+      <label>Email ID</label>
+      <input type="email" placeholder="john.doe@example.com">
+
+      <label>Address</label>
+      <textarea rows="2" placeholder="123 Main St, Anytown, USA"></textarea>
+
+      <label>Department</label>
+      <select>
+        <option>Select a department</option>
+        <option>Computer Science</option>
+        <option>Information Technology</option>
+        <option>Electronics</option>
+        <option>Mechanical</option>
+      </select>
+
+      <label>Year of Study</label>
+      <select>
+        <option>Select your year</option>
+        <option>I Year</option>
+        <option>II Year</option>
+        <option>III Year</option>
+        <option>IV Year</option>
+      </select>
+
+      <label>Register Number</label>
+      <input type="text" placeholder="e.g. U20CS101">
+
+      <label>Upload Photo</label>
+      <div class="upload-box">
+        <input type="file" accept="image/png, image/jpeg, image/webp">
+        <p>Click or drag to upload</p>
+        <small>A recent passport-sized photograph is required (PNG, JPG, or WEBP, max 5MB).</small>
+      </div>
+
+      <div class="buttons">
+        <button type="reset" class="reset-btn">Reset</button>
+        <button type="submit" class="submit-btn">Submit</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
